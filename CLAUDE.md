@@ -8,3 +8,6 @@ Pick one lead design skill per task; don't stack competing house styles.
 - Product UI, app screens (including native iOS/Android and Expo), UX critique, audits, polish, design systems: `impeccable`.
 - Motion: `animate-expo` for React Native/Expo, `animate` for web; `animation-performance` for jank; `emil-design-eng` and `apple-design` as supporting references, not as the lead.
 - When a skill or flow (e.g. savvy-flow) asks for `frontend-design`, use `impeccable` instead.
+
+# Prosa: back end é somente leitura
+`/Users/eduardofrois/lab/prosa/prosa-api` (Laravel) é de outro desenvolvedor. NUNCA edite, crie ou apague arquivos ali, e NUNCA rode git commit/push/tag/branch/reset/checkout nesse repositório. Só leitura, para entender o contrato. Nossa responsabilidade é apenas o front end (`prosa-app`). Divergência no contrato: avise o usuário, não corrija no back end.

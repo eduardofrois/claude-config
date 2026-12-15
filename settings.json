@@ -2,7 +2,11 @@
   "env": {
     "CLAUDE_CODE_PLUGIN_DIRS": "/Users/level33/claude-kit/plugins/savvy-progress:/Users/level33/claude-kit/plugins/session-band"
   },
-  "model": "sonnet",
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
+  "model": "opus",
   "hooks": {
     "PreToolUse": [
       {
@@ -34,11 +38,7 @@
   "effortLevel": "high",
   "theme": "dark-daltonized",
   "switchModelsOnFlag": true,
-  "inputNeededNotifEnabled": true,
-  "agentPushNotifEnabled": true,
   "remoteControlAtStartup": true,
-    "attribution": {
-    "commit": "",
-    "pr": ""
-  }
+  "inputNeededNotifEnabled": true,
+  "agentPushNotifEnabled": true
 }
